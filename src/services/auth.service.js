@@ -3,7 +3,7 @@ const { User, Role } = require('../models');
 const { signAccessToken } = require('../utils/jwt');
 const { BadRequestError, ConflictError, UnauthorizedError } = require('../utils/errors');
 
-const ALLOWED_ROLES = ['user', 'pharmacy', 'superadmin', 'admin', 'manger'];
+const ALLOWED_ROLES = ['user', 'admin', 'manager', 'superadmin'];
 
 async function register({ fullName, email, password, roleName = 'user' }) {
   if (!fullName || !email || !password) {

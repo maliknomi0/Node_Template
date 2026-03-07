@@ -16,10 +16,10 @@ router.get('/admin-only', authenticate, authorize('admin', 'superadmin'), (req, 
   });
 });
 
-router.get('/pharmacy-only', authenticate, authorize('pharmacy'), (req, res) => {
+router.get('/manager-only', authenticate, authorize('manager'), (req, res) => {
   res.status(200).json({
     status: 'success',
-    message: 'Pharmacy area access granted',
+    message: 'Manager area access granted',
     data: req.auth
   });
 });

@@ -10,10 +10,9 @@ Authentication and role-based authorization API built with:
 ## Roles included
 
 - `user`
-- `pharmacy`
-- `superadmin`
 - `admin`
-- `manger`
+- `manager`
+- `superadmin`
 
 ## Setup
 
@@ -73,7 +72,7 @@ Base URL: `http://localhost:3000/api`
 - `POST /auth/login`
 - `GET /auth/me` (Bearer token required)
 - `GET /auth/admin-only` (roles: `admin`, `superadmin`)
-- `GET /auth/pharmacy-only` (role: `pharmacy`)
+- `GET /auth/manager-only` (role: `manager`)
 
 ## Sample Requests
 
